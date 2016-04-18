@@ -1,4 +1,5 @@
-"홈":https://github.com/ODuck/Passion/wiki
-"소개":https://github.com/ODuck/Passion/wiki/소개
-"활동내역":https://github.com/ODuck/Passion/wiki/활동내역
-"1주차":https://github.com/ODuck/Passion/wiki/1주차
+* "홈":https://github.com/ODuck/Passion/wiki
+* "소개":https://github.com/ODuck/Passion/wiki/소개
+* "활동내역":https://github.com/ODuck/Passion/wiki/활동내역
+** "1주차":https://github.com/ODuck/Passion/wiki/1주차
+** 2주차
